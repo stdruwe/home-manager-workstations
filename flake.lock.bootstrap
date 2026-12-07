@@ -24,7 +24,7 @@
     "hab": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-QMk+ylHUfkAhAFHAvr4aIiwK9W0SkHSpTClA+eN2RiA=",
+        "narHash": "sha256-vXMB8n3xjNprcyRln/9DoBkjJ9Qgl9voBIXTKw/CLRs=",
         "type": "file",
         "url": "https://github.com/balloob/home-assistant-build-cli/releases/latest/download/hab-linux-amd64"
       },
@@ -43,11 +43,11 @@
         "uv2nix": "uv2nix"
       },
       "locked": {
-        "lastModified": 1796054139,
-        "narHash": "sha256-gRocLDnPSPb5izihhCqZ1JHRfnJ867nI5Ftzm8TXDjc=",
+        "lastModified": 1796656431,
+        "narHash": "sha256-9ls1kgw1/j/E+LR3iQoXEHipFbjc7Ndvfd93SwZEB+Q=",
         "owner": "NousResearch",
         "repo": "hermes-agent",
-        "rev": "9cbbbf593622b8ceb32605f6a00e28e37c3c5e33",
+        "rev": "fd383f0493972a9f63cadccc9ba7183aa2576e3f",
         "type": "github"
       },
       "original": {
@@ -84,11 +84,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796054187,
-        "narHash": "sha256-yK8Sa7L7Jcf7dpbkF1WE4BOuCjgmT/qjstoC43EUHIc=",
+        "lastModified": 1796619730,
+        "narHash": "sha256-oTnQZxyHhr3Gi29Qv6jkeM8pAI1H3qezzf3M7te2+pQ=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "c3c69acb46d3ecdadcb0f22da8be6b59fdbabf71",
+        "rev": "b477e688fdb29844e805cc87dd2417875fbdb853",
         "type": "github"
       },
       "original": {
@@ -104,11 +104,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796022594,
-        "narHash": "sha256-Qe8pt4CGwko+PM9q69RPUXo2SzxUH7IRA0hUMj6rzn4=",
+        "lastModified": 1796554698,
+        "narHash": "sha256-HD+gzu9E9NDrh3T5CaZiCwP5JRKhu3PpNLgGcw9EtDk=",
         "owner": "nix-community",
         "repo": "nix-index-database",
-        "rev": "dc814325a5da6712f1eaa5f99cfa5f9ce4aa3cb5",
+        "rev": "8b44a868d76dad6f757029e918541b3803a3539d",
         "type": "github"
       },
       "original": {
@@ -135,11 +135,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1795911899,
-        "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
         "type": "github"
       },
       "original": {
